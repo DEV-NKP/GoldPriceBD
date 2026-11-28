@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T09:58:59.141Z",
-  "bajus_date": "Saturday, November 28, 2026",
+  "generated_at": "2026-11-28T18:08:06.617Z",
+  "bajus_date": "Sunday, November 29, 2026",
   "bajus_ok": true,
   "bajus_cached": false,
   "bajus_source": "alamin",
@@ -8,7 +8,7 @@
   "fx_ok": true,
   "gold": {
     "date": "2026-11-28",
-    "timestamp": "2026-11-28T09:58:59.141Z",
+    "timestamp": "2026-11-28T18:08:06.617Z",
     "data_source": "alamin",
     "bajus_g22": 17280,
     "bajus_g21": 16505,
@@ -27,7 +27,7 @@
   },
   "silver": {
     "date": "2026-11-28",
-    "timestamp": "2026-11-28T09:58:59.141Z",
+    "timestamp": "2026-11-28T18:08:06.617Z",
     "data_source": "alamin",
     "bajus_s22": 260,
     "bajus_s21": 250,
