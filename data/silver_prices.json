@@ -3234,5 +3234,18 @@
     "bajus_s21_vori": 2916,
     "bajus_s18_vori": 2508,
     "bajus_str_vori": 22453
+  },
+  {
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T16:00:02.055Z",
+    "data_source": "alamin",
+    "bajus_s22": 275,
+    "bajus_s21": 265,
+    "bajus_s18": 225,
+    "bajus_str": 1983,
+    "bajus_s22_vori": 3208,
+    "bajus_s21_vori": 3091,
+    "bajus_s18_vori": 2624,
+    "bajus_str_vori": 23130
   }
 ]
