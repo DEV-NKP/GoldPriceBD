@@ -6778,5 +6778,20 @@
     "silver_chg_pct": null,
     "silver_gram_bdt": 176.6548,
     "usd_bdt": 125.590468
+  },
+  {
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T04:09:57.851Z",
+    "gold_usd_oz": 3595.320068,
+    "gold_prev_usd_oz": null,
+    "gold_chg_usd": null,
+    "gold_chg_pct": null,
+    "gold_gram_bdt": 14526.51,
+    "silver_usd_oz": 42.75,
+    "silver_prev_usd_oz": null,
+    "silver_chg_usd": null,
+    "silver_chg_pct": null,
+    "silver_gram_bdt": 172.7269,
+    "usd_bdt": 125.670408
   }
 ]
