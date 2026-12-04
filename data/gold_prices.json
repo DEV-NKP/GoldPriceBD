@@ -3809,15 +3809,15 @@
   },
   {
     "date": "2026-12-04",
-    "timestamp": "2026-12-04T05:28:54.687Z",
+    "timestamp": "2026-12-04T22:07:15.062Z",
     "data_source": "alamin",
-    "bajus_g22": 17550,
-    "bajus_g21": 16760,
-    "bajus_g18": 14395,
+    "bajus_g22": 17370,
+    "bajus_g21": 16590,
+    "bajus_g18": 14250,
     "bajus_gtr": 11615,
-    "bajus_g22_vori": 204703,
-    "bajus_g21_vori": 195489,
-    "bajus_g18_vori": 167903,
+    "bajus_g22_vori": 202604,
+    "bajus_g21_vori": 193506,
+    "bajus_g18_vori": 166212,
     "bajus_gtr_vori": 135477
   }
 ]
