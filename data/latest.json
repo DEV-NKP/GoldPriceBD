@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:07:15.062Z",
+  "generated_at": "2026-12-05T03:45:36.957Z",
   "bajus_date": "Saturday, December 5, 2026",
   "bajus_ok": true,
   "bajus_cached": false,
@@ -7,8 +7,8 @@
   "intl_ok": true,
   "fx_ok": true,
   "gold": {
-    "date": "2026-12-04",
-    "timestamp": "2026-12-04T22:07:15.062Z",
+    "date": "2026-12-05",
+    "timestamp": "2026-12-05T03:45:36.957Z",
     "data_source": "alamin",
     "bajus_g22": 17370,
     "bajus_g21": 16590,
@@ -22,12 +22,12 @@
     "intl_prev_usd_oz": null,
     "intl_chg_usd": null,
     "intl_chg_pct": null,
-    "intl_gram_bdt": 15230.52,
-    "usd_bdt": 124.823133
+    "intl_gram_bdt": 15213.12,
+    "usd_bdt": 124.680525
   },
   "silver": {
-    "date": "2026-12-04",
-    "timestamp": "2026-12-04T22:07:15.062Z",
+    "date": "2026-12-05",
+    "timestamp": "2026-12-05T03:45:36.957Z",
     "data_source": "alamin",
     "bajus_s22": 275,
     "bajus_s21": 265,
@@ -37,17 +37,17 @@
     "bajus_s21_vori": 3091,
     "bajus_s18_vori": 2624,
     "bajus_str_vori": 23130,
-    "intl_usd_oz": 46.363998,
+    "intl_usd_oz": 46.3535,
     "intl_prev_usd_oz": null,
     "intl_chg_usd": null,
     "intl_chg_pct": null,
-    "intl_gram_bdt": 186.0659,
-    "usd_bdt": 124.823133
+    "intl_gram_bdt": 185.8112,
+    "usd_bdt": 124.680525
   },
   "counts": {
     "gold": 294,
     "silver": 250,
-    "intl": 442
+    "intl": 443
   },
   "bajus_raw": "alaminjewellers.com"
 }
