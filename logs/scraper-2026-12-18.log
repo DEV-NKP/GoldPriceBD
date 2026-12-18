@@ -46,3 +46,19 @@
 [2026-12-18T16:53:18.216Z] [INFO ] Intl: updated same-day entry
 [2026-12-18T16:53:18.232Z] [INFO ] latest.json written | Final source: alamin
 [2026-12-18T16:53:18.233Z] [INFO ] ══════════════════════════════════════════════
+[2026-12-18T20:59:35.990Z] [INFO ] ══════════════════════════════════════════════
+[2026-12-18T20:59:35.993Z] [INFO ] SonarGold Scraper v4.5 (Fully Dynamic Alamin) starting...
+[2026-12-18T20:59:35.994Z] [INFO ] Mode: LIVE
+[2026-12-18T20:59:35.996Z] [INFO ] ══════════════════════════════════════════════
+[2026-12-18T20:59:36.000Z] [INFO ] History size — Gold: 297, Silver: 253, Intl: 456
+[2026-12-18T20:59:36.001Z] [INFO ] ════════════════════════════════
+[2026-12-18T20:59:36.002Z] [INFO ] Starting BAJUS scrape v4.5 (Fully Dynamic Alamin)...
+[2026-12-18T20:59:36.004Z] [INFO ] Trying Strategy 1: alaminjewellers.com (dynamic)...
+[2026-12-18T20:59:36.186Z] [INFO ] ✓ alaminjewellers success: 22K=17730 21K=16930 18K=14545 Trad=11850
+[2026-12-18T20:59:36.188Z] [INFO ] SUCCESS — Source: alamin
+[2026-12-18T20:59:36.190Z] [INFO ] Fetching international prices...
+[2026-12-18T20:59:36.882Z] [INFO ] Gold: no change — skipping append
+[2026-12-18T20:59:36.883Z] [INFO ] Silver: no change — skipping append
+[2026-12-18T20:59:36.885Z] [INFO ] Intl: updated same-day entry
+[2026-12-18T20:59:36.899Z] [INFO ] latest.json written | Final source: alamin
+[2026-12-18T20:59:36.900Z] [INFO ] ══════════════════════════════════════════════
