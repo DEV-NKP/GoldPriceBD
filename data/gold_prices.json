@@ -3858,5 +3858,18 @@
     "bajus_g21_vori": 197472,
     "bajus_g18_vori": 169653,
     "bajus_gtr_vori": 138218
+  },
+  {
+    "date": "2026-12-19",
+    "timestamp": "2026-12-19T05:38:13.159Z",
+    "data_source": "alamin",
+    "bajus_g22": 17460,
+    "bajus_g21": 16675,
+    "bajus_g18": 14325,
+    "bajus_gtr": 11675,
+    "bajus_g22_vori": 203653,
+    "bajus_g21_vori": 194497,
+    "bajus_g18_vori": 167087,
+    "bajus_gtr_vori": 136177
   }
 ]
