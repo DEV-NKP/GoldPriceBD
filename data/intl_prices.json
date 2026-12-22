@@ -7081,17 +7081,17 @@
   },
   {
     "date": "2026-12-22",
-    "timestamp": "2026-12-22T08:44:34.632Z",
-    "gold_usd_oz": 3595.110107,
+    "timestamp": "2026-12-22T16:33:00.036Z",
+    "gold_usd_oz": 3595.070068,
     "gold_prev_usd_oz": null,
     "gold_chg_usd": null,
     "gold_chg_pct": null,
-    "gold_gram_bdt": 14446.69,
-    "silver_usd_oz": 41.329498,
+    "gold_gram_bdt": 14446.53,
+    "silver_usd_oz": 41.265999,
     "silver_prev_usd_oz": null,
     "silver_chg_usd": null,
     "silver_chg_pct": null,
-    "silver_gram_bdt": 166.0796,
+    "silver_gram_bdt": 165.8244,
     "usd_bdt": 124.987163
   }
 ]
