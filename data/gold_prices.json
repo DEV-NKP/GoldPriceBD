@@ -3913,15 +3913,15 @@
   },
   {
     "date": "2026-12-28",
-    "timestamp": "2026-12-28T09:32:15.652Z",
+    "timestamp": "2026-12-28T20:40:44.058Z",
     "data_source": "alamin",
     "bajus_g22": 17100,
     "bajus_g21": 16330,
     "bajus_g18": 14030,
-    "bajus_gtr": 11495,
+    "bajus_gtr": 11435,
     "bajus_g22_vori": 199454,
     "bajus_g21_vori": 190473,
     "bajus_g18_vori": 163646,
-    "bajus_gtr_vori": 134078
+    "bajus_gtr_vori": 133378
   }
 ]
