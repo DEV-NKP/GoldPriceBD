@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:32:02.423Z",
+  "generated_at": "2026-12-29T12:08:45.380Z",
   "bajus_date": "Tuesday, December 29, 2026",
   "bajus_ok": true,
   "bajus_cached": false,
@@ -8,7 +8,7 @@
   "fx_ok": true,
   "gold": {
     "date": "2026-12-29",
-    "timestamp": "2026-12-29T03:32:02.423Z",
+    "timestamp": "2026-12-29T12:08:45.380Z",
     "data_source": "alamin",
     "bajus_g22": 17100,
     "bajus_g21": 16330,
@@ -18,16 +18,16 @@
     "bajus_g21_vori": 190473,
     "bajus_g18_vori": 163646,
     "bajus_gtr_vori": 133378,
-    "intl_usd_oz": 3606.429932,
+    "intl_usd_oz": 3589.889893,
     "intl_prev_usd_oz": null,
     "intl_chg_usd": null,
     "intl_chg_pct": null,
-    "intl_gram_bdt": 14541.1,
+    "intl_gram_bdt": 14474.41,
     "usd_bdt": 125.409098
   },
   "silver": {
     "date": "2026-12-29",
-    "timestamp": "2026-12-29T03:32:02.423Z",
+    "timestamp": "2026-12-29T12:08:45.380Z",
     "data_source": "alamin",
     "bajus_s22": 275,
     "bajus_s21": 265,
@@ -37,11 +37,11 @@
     "bajus_s21_vori": 3091,
     "bajus_s18_vori": 2624,
     "bajus_str_vori": 1983,
-    "intl_usd_oz": 42.254002,
+    "intl_usd_oz": 42.436501,
     "intl_prev_usd_oz": null,
     "intl_chg_usd": null,
     "intl_chg_pct": null,
-    "intl_gram_bdt": 170.3678,
+    "intl_gram_bdt": 171.1037,
     "usd_bdt": 125.409098
   },
   "counts": {
